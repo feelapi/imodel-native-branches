@@ -202,6 +202,7 @@ struct ConnectionCache final {
         void SetCacheStatementsPerWork(uint32_t);
         void SetMaxPoolSize(uint32_t newSize)  {m_poolSize = newSize; }
         void SyncAttachDbs();
+        void Clear();
 };
 
 struct RunnableRequestQueue;
