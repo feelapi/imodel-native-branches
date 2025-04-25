@@ -333,6 +333,7 @@ void ConnectionCache::InterruptIf(std::function<bool(RunnableRequestBase const&)
 // @bsimethod
 //---------------------------------------------------------------------------------------
 void ConnectionCache::Clear() {
+    recursive_guard_t lock(m_mutex);
     m_conns.clear();
     m_syncConn = nullptr;
 }
