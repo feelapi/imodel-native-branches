@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ECSchema schemaName="DgnCustomItemTypes_OHDOT_DU" alias="OHDOT_DU" version="01.00.04" displayLabel="OHDOT_DU" xmlns="http://www.bentley.com/schemas/Bentley.ECXML.3.2">
+    <ECSchemaReference name="BisCore" version="01.00.18" alias="bis"/>
+    <ECSchemaReference name="CoreCustomAttributes" version="01.00.04" alias="CoreCA"/>
+    <ECSchemaReference name="ECv3ConversionAttributes" version="01.00.01" alias="V2ToV3"/>
+    <ECSchemaReference name="Formats" version="01.00.00" alias="f"/>
+    <ECSchemaReference name="Units" version="01.00.08" alias="u"/>
+    <ECCustomAttributes>
+        <DynamicSchema xmlns="CoreCustomAttributes.01.00.04"/>
+    </ECCustomAttributes>
+    <ECEntityClass typeName="OHDOT_StormSanConduit__x007C__CalcPropsSetup">
+        <BaseClass>bis:GraphicalElement3d</BaseClass>
+        <ECProperty propertyName="FeatureName__x007C__CalcSetup" typeName="string" displayLabel="FeatureName|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418097"/>
+        <ECProperty propertyName="NodeToNodeLength__x007C__CalcSetup" typeName="string" displayLabel="NodeToNodeLength|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418111"/>
+        <ECProperty propertyName="Size__x007C__CalcSetup" typeName="string" displayLabel="Size|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418110"/>
+        <ECProperty propertyName="NodeToNodeSlope__x007C__CalcSetup" typeName="string" displayLabel="NodeToNodeSlope|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418108"/>
+        <ECProperty propertyName="StartNodeID__x007C__CalcSetup" typeName="string" displayLabel="StartNodeID|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418104"/>
+        <ECProperty propertyName="StartNodeName__x007C__CalcSetup" typeName="string" displayLabel="StartNodeName|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418105"/>
+        <ECProperty propertyName="StartElevation__x007C__CalcSetup" typeName="string" displayLabel="StartElevation|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418107"/>
+        <ECProperty propertyName="StopNodeID__x007C__CalcSetup" typeName="string" displayLabel="StopNodeID|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418103"/>
+        <ECProperty propertyName="StopNodeName__x007C__CalcSetup" typeName="string" displayLabel="StopNodeName|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418102"/>
+        <ECProperty propertyName="StopElevation__x007C__CalcSetup" typeName="string" displayLabel="StopElevation|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418106"/>
+        <ECProperty propertyName="StartBaselineName__x007C__CalcSetup" typeName="string" displayLabel="StartBaselineName|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418096"/>
+        <ECProperty propertyName="StartStation__x007C__CalcSetup" typeName="string" displayLabel="StartStation|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418095"/>
+        <ECProperty propertyName="StartOffset__x007C__CalcSetup" typeName="string" displayLabel="StartOffset|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418094"/>
+        <ECProperty propertyName="StartAbsOffset__x007C__CalcSetup" typeName="string" displayLabel="StartAbsOffset|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418093"/>
+        <ECProperty propertyName="StartOffsetSide__x007C__CalcSetup" typeName="string" displayLabel="StartOffsetSide|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418092"/>
+        <ECProperty propertyName="StopBaselineName__x007C__CalcSetup" typeName="string" displayLabel="StopBaselineName|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418091"/>
+        <ECProperty propertyName="StopStation__x007C__CalcSetup" typeName="string" displayLabel="StopStation|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418090"/>
+        <ECProperty propertyName="StopOffset__x007C__CalcSetup" typeName="string" displayLabel="StopOffset|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418089"/>
+        <ECProperty propertyName="StopAbsOffset__x007C__CalcSetup" typeName="string" displayLabel="StopAbsOffset|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418088"/>
+        <ECProperty propertyName="StopOffsetSide__x007C__CalcSetup" typeName="string" displayLabel="StopOffsetSide|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" priority="2147418087"/>
+    </ECEntityClass>
+    <ECEntityClass typeName="OHDOT_StormSanConduit__x007C__DefaultPropsSetup">
+        <BaseClass>bis:GraphicalElement3d</BaseClass>
+        <ECProperty propertyName="Type__x007C__DefaultSetup" typeName="boolean" displayLabel="Type|DefaultSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__DefaultPropsSetup" priority="2147418109"/>
+        <ECProperty propertyName="Category__x007C__DefaultSetup" typeName="boolean" displayLabel="Category|DefaultSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__DefaultPropsSetup" priority="2147418101"/>
+        <ECProperty propertyName="isExisting__x007C__DefaultSetup" typeName="boolean" displayLabel="isExisting|DefaultSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__DefaultPropsSetup" priority="2147418100"/>
+        <ECProperty propertyName="Prefix__x007C__DefaultSetup" typeName="boolean" displayLabel="Prefix|DefaultSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__DefaultPropsSetup" priority="2147418099"/>
+        <ECProperty propertyName="Suffix__x007C__DefaultSetup" typeName="boolean" displayLabel="Suffix|DefaultSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__DefaultPropsSetup" priority="2147418096"/>
+    </ECEntityClass>
+    <ECEntityClass typeName="OHDOT_StormSanConduit__x007C__Overwrite">
+        <BaseClass>bis:GraphicalElement3d</BaseClass>
+        <ECProperty propertyName="NodeToNodeLength__x007C__Overwrite" typeName="boolean" displayLabel="NodeToNodeLength|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__Overwrite" priority="2147418111"/>
+        <ECProperty propertyName="Size__x007C__Overwrite" typeName="boolean" displayLabel="Size|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__Overwrite" priority="2147418110"/>
+        <ECProperty propertyName="Type__x007C__Overwrite" typeName="boolean" displayLabel="Type|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__Overwrite" priority="2147418109"/>
+        <ECProperty propertyName="NodeToNodeSlope__x007C__Overwrite" typeName="boolean" displayLabel="NodeToNodeSlope|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__Overwrite" priority="2147418108"/>
+        <ECProperty propertyName="StartElevation__x007C__Overwrite" typeName="boolean" displayLabel="StartElevation|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__Overwrite" priority="2147418107"/>
+        <ECProperty propertyName="StopElevation__x007C__Overwrite" typeName="boolean" displayLabel="StopElevation|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__Overwrite" priority="2147418106"/>
+        <ECProperty propertyName="Category__x007C__Overwrite" typeName="boolean" displayLabel="Category|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__Overwrite" priority="2147418101"/>
+        <ECProperty propertyName="isExisting__x007C__Overwrite" typeName="boolean" displayLabel="isExisting|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__Overwrite" priority="2147418100"/>
+        <ECProperty propertyName="Prefix__x007C__Overwrite" typeName="boolean" displayLabel="Prefix|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__Overwrite" priority="2147418099"/>
+        <ECProperty propertyName="Suffix__x007C__Overwrite" typeName="boolean" displayLabel="Suffix|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__Overwrite" priority="2147418096"/>
+    </ECEntityClass>
+    <ECEntityClass typeName="OHDOT_StormSanConduit__x007C__UDXPropsSetup">
+        <BaseClass>bis:GraphicalElement3d</BaseClass>
+        <ECProperty propertyName="Type__x007C__UDXSetup" typeName="string" displayLabel="Type|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__UDXPropsSetup" priority="2147418109"/>
+        <ECProperty propertyName="Suffix__x007C__UDXSetup" typeName="string" displayLabel="Suffix|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__UDXPropsSetup" priority="2147418096"/>
+        <ECProperty propertyName="StartBaselineName__x007C__UDXSetup" typeName="string" displayLabel="StartBaselineName|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__UDXPropsSetup" priority="2147418092"/>
+        <ECProperty propertyName="StartStation__x007C__UDXSetup" typeName="string" displayLabel="StartStation|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__UDXPropsSetup" priority="2147418091"/>
+        <ECProperty propertyName="StartOffset__x007C__UDXSetup" typeName="string" displayLabel="StartOffset|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__UDXPropsSetup" priority="2147418090"/>
+        <ECProperty propertyName="StartAbsOffset__x007C__UDXSetup" typeName="string" displayLabel="StartAbsOffset|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__UDXPropsSetup" priority="2147418089"/>
+        <ECProperty propertyName="StartOffsetSide__x007C__UDXSetup" typeName="string" displayLabel="StartOffsetSide|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__UDXPropsSetup" priority="2147418088"/>
+        <ECProperty propertyName="StopBaselineName__x007C__UDXSetup" typeName="string" displayLabel="StopBaselineName|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__UDXPropsSetup" priority="2147418087"/>
+        <ECProperty propertyName="StopStation__x007C__UDXSetup" typeName="string" displayLabel="StopStation|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__UDXPropsSetup" priority="2147418086"/>
+        <ECProperty propertyName="StopOffset__x007C__UDXSetup" typeName="string" displayLabel="StopOffset|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__UDXPropsSetup" priority="2147418085"/>
+        <ECProperty propertyName="StopAbsOffset__x007C__UDXSetup" typeName="string" displayLabel="StopAbsOffset|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__UDXPropsSetup" priority="2147418084"/>
+        <ECProperty propertyName="StopOffsetSide__x007C__UDXSetup" typeName="string" displayLabel="StopOffsetSide|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__UDXPropsSetup" priority="2147418083"/>
+    </ECEntityClass>
+    <ECEntityClass typeName="OHDOT_StormSanConduitElementAspect">
+        <BaseClass>bis:ElementMultiAspect</BaseClass>
+        <ECProperty propertyName="Category" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418102"/>
+        <ECProperty propertyName="CFN" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418110"/>
+        <ECProperty propertyName="FeatureName" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418111"/>
+        <ECProperty propertyName="FeatureName_Prefix" typeName="string" readOnly="true" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418109"/>
+        <ECProperty propertyName="isExisting" typeName="boolean" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418109"/>
+        <ECProperty propertyName="NodeToNodeLength" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418110" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="NodeToNodeSlope" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418101" kindOfQuantity="SLOPE">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>PERCENT_SLOPE</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="Prefix" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418108"/>
+        <ECProperty propertyName="Prefix_Size" typeName="string" readOnly="true" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418105"/>
+        <ECProperty propertyName="Prefix_Type" typeName="string" readOnly="true" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418100"/>
+        <ECProperty propertyName="Size" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418106"/>
+        <ECProperty propertyName="StartAbsOffset" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418087" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="StartBaselineName" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418090"/>
+        <ECProperty propertyName="StartElevation" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418098" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="StartNodeID" typeName="int" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418100"/>
+        <ECProperty propertyName="StartNodeName" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418099"/>
+        <ECProperty propertyName="StartOffset" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418088" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="StartOffsetSide" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418086"/>
+        <ECProperty propertyName="StartStation" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418089"/>
+        <ECProperty propertyName="StopAbsOffset" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418082" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="StopBaselineName" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418085"/>
+        <ECProperty propertyName="StopElevation" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418095" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="StopNodeID" typeName="int" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418097"/>
+        <ECProperty propertyName="StopNodeName" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418096"/>
+        <ECProperty propertyName="StopOffset" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418083" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="StopOffsetSide" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418081"/>
+        <ECProperty propertyName="StopStation" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418084"/>
+        <ECProperty propertyName="Suffix" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418091"/>
+        <ECProperty propertyName="Type" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" priority="2147418104"/>
+    </ECEntityClass>
+    <ECEntityClass typeName="OHDOT_StormSanNode__x007C__CalcPropsSetup">
+        <BaseClass>bis:GraphicalElement3d</BaseClass>
+        <ECProperty propertyName="Offset__x007C__CalcSetup" typeName="string" displayLabel="Offset|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418110"/>
+        <ECProperty propertyName="AbsOffset__x007C__CalcSetup" typeName="string" displayLabel="AbsOffset|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418109"/>
+        <ECProperty propertyName="OffsetSide__x007C__CalcSetup" typeName="string" displayLabel="OffsetSide|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418108"/>
+        <ECProperty propertyName="Grate_Rim_Elevation__x007C__CalcSetup" typeName="string" displayLabel="Grate_Rim_Elevation|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418107"/>
+        <ECProperty propertyName="Conduit1Size__x007C__CalcSetup" typeName="string" displayLabel="Conduit1Size|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418106"/>
+        <ECProperty propertyName="Conduit1Invert__x007C__CalcSetup" typeName="string" displayLabel="Conduit1Invert|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418105"/>
+        <ECProperty propertyName="Conduit1Angle__x007C__CalcSetup" typeName="string" displayLabel="Conduit1Angle|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418104"/>
+        <ECProperty propertyName="Conduit1Direction__x007C__CalcSetup" typeName="string" displayLabel="Conduit1Direction|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418103"/>
+        <ECProperty propertyName="Conduit2Angle__x007C__CalcSetup" typeName="string" displayLabel="Conduit2Angle|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418102"/>
+        <ECProperty propertyName="Conduit2Direction__x007C__CalcSetup" typeName="string" displayLabel="Conduit2Direction|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418101"/>
+        <ECProperty propertyName="Conduit3Angle__x007C__CalcSetup" typeName="string" displayLabel="Conduit3Angle|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418100"/>
+        <ECProperty propertyName="Conduit3Direction__x007C__CalcSetup" typeName="string" displayLabel="Conduit3Direction|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418099"/>
+        <ECProperty propertyName="Conduit4Angle__x007C__CalcSetup" typeName="string" displayLabel="Conduit4Angle|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418098"/>
+        <ECProperty propertyName="Conduit5Angle__x007C__CalcSetup" typeName="string" displayLabel="Conduit5Angle|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418097"/>
+        <ECProperty propertyName="Conduit4Direction__x007C__CalcSetup" typeName="string" displayLabel="Conduit4Direction|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418096"/>
+        <ECProperty propertyName="Conduit5Direction__x007C__CalcSetup" typeName="string" displayLabel="Conduit5Direction|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418095"/>
+        <ECProperty propertyName="OutgoingConduitSize__x007C__CalcSetup" typeName="string" displayLabel="OutgoingConduitSize|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418094"/>
+        <ECProperty propertyName="OutgoingConduitAngle__x007C__CalcSetup" typeName="string" displayLabel="OutgoingConduitAngle|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418093"/>
+        <ECProperty propertyName="OutgoingConduitDirection__x007C__CalcSetup" typeName="string" displayLabel="OutgoingConduitDirection|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418092"/>
+        <ECProperty propertyName="Conduit2Invert__x007C__CalcSetup" typeName="string" displayLabel="Conduit2Invert|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418091"/>
+        <ECProperty propertyName="Conduit3Invert__x007C__CalcSetup" typeName="string" displayLabel="Conduit3Invert|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418090"/>
+        <ECProperty propertyName="Conduit4Invert__x007C__CalcSetup" typeName="string" displayLabel="Conduit4Invert|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418089"/>
+        <ECProperty propertyName="Conduit5Invert__x007C__CalcSetup" typeName="string" displayLabel="Conduit5Invert|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418088"/>
+        <ECProperty propertyName="Conduit2Size__x007C__CalcSetup" typeName="string" displayLabel="Conduit2Size|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418087"/>
+        <ECProperty propertyName="Conduit3Size__x007C__CalcSetup" typeName="string" displayLabel="Conduit3Size|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418086"/>
+        <ECProperty propertyName="Conduit4Size__x007C__CalcSetup" typeName="string" displayLabel="Conduit4Size|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418085"/>
+        <ECProperty propertyName="Conduit5Size__x007C__CalcSetup" typeName="string" displayLabel="Conduit5Size|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418084"/>
+        <ECProperty propertyName="OutgoingConduitLabel__x007C__CalcSetup" typeName="string" displayLabel="OutgoingConduitLabel|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418083"/>
+        <ECProperty propertyName="Conduit1Label__x007C__CalcSetup" typeName="string" displayLabel="Conduit1Label|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418082"/>
+        <ECProperty propertyName="Conduit2Label__x007C__CalcSetup" typeName="string" displayLabel="Conduit2Label|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418081"/>
+        <ECProperty propertyName="Conduit3Label__x007C__CalcSetup" typeName="string" displayLabel="Conduit3Label|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418080"/>
+        <ECProperty propertyName="Conduit4Label__x007C__CalcSetup" typeName="string" displayLabel="Conduit4Label|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418079"/>
+        <ECProperty propertyName="Conduit5Label__x007C__CalcSetup" typeName="string" displayLabel="Conduit5Label|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418078"/>
+        <ECProperty propertyName="Conduit1Type__x007C__CalcSetup" typeName="string" displayLabel="Conduit1Type|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418077"/>
+        <ECProperty propertyName="Conduit2Type__x007C__CalcSetup" typeName="string" displayLabel="Conduit2Type|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418076"/>
+        <ECProperty propertyName="Conduit3Type__x007C__CalcSetup" typeName="string" displayLabel="Conduit3Type|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418075"/>
+        <ECProperty propertyName="Conduit4Type__x007C__CalcSetup" typeName="string" displayLabel="Conduit4Type|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418074"/>
+        <ECProperty propertyName="Conduit5Type__x007C__CalcSetup" typeName="string" displayLabel="Conduit5Type|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418073"/>
+        <ECProperty propertyName="OutgoingConduitType__x007C__CalcSetup" typeName="string" displayLabel="OutgoingConduitType|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418072"/>
+        <ECProperty propertyName="OutgoingConduitInvert__x007C__CalcSetup" typeName="string" displayLabel="OutgoingConduitInvert|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418071"/>
+        <ECProperty propertyName="Station__x007C__CalcSetup" typeName="string" displayLabel="Station|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418068"/>
+        <ECProperty propertyName="Conduit1isExisting__x007C__CalcSetup" typeName="string" displayLabel="Conduit1isExisting|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418065"/>
+        <ECProperty propertyName="Conduit1Prefix__x007C__CalcSetup" typeName="string" displayLabel="Conduit1Prefix|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418064"/>
+        <ECProperty propertyName="Conduit2Prefix__x007C__CalcSetup" typeName="string" displayLabel="Conduit2Prefix|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418063"/>
+        <ECProperty propertyName="Conduit2isExisting__x007C__CalcSetup" typeName="string" displayLabel="Conduit2isExisting|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418062"/>
+        <ECProperty propertyName="Conduit3Prefix__x007C__CalcSetup" typeName="string" displayLabel="Conduit3Prefix|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418061"/>
+        <ECProperty propertyName="Conduit3isExisting__x007C__CalcSetup" typeName="string" displayLabel="Conduit3isExisting|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418060"/>
+        <ECProperty propertyName="Conduit4Prefix__x007C__CalcSetup" typeName="string" displayLabel="Conduit4Prefix|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418059"/>
+        <ECProperty propertyName="Conduit4isExisting__x007C__CalcSetup" typeName="string" displayLabel="Conduit4isExisting|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418058"/>
+        <ECProperty propertyName="Conduit5Prefix__x007C__CalcSetup" typeName="string" displayLabel="Conduit5Prefix|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418057"/>
+        <ECProperty propertyName="Conduit5isExisting__x007C__CalcSetup" typeName="string" displayLabel="Conduit5isExisting|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418056"/>
+        <ECProperty propertyName="OutgoingConduitPrefix__x007C__CalcSetup" typeName="string" displayLabel="OutgoingConduitPrefix|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418055"/>
+        <ECProperty propertyName="OutgoingConduitisExisting__x007C__CalcSetup" typeName="string" displayLabel="OutgoingConduitisExisting|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418054"/>
+        <ECProperty propertyName="FeatureName__x007C__CalcSetup" typeName="string" displayLabel="FeatureName|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418053"/>
+        <ECProperty propertyName="BaselineName__x007C__CalcSetup" typeName="string" displayLabel="BaselineName|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418052"/>
+        <ECProperty propertyName="ConnectedPipes__x007C__CalcSetup" typeName="string" displayLabel="ConnectedPipes|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418051"/>
+        <ECProperty propertyName="ConnectedPipes_withInverts__x007C__CalcSetup" typeName="string" displayLabel="ConnectedPipes_withInverts|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418050"/>
+        <ECProperty propertyName="Invert_Elevation__x007C__CalcSetup" typeName="string" displayLabel="Invert_Elevation|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" priority="2147418049"/>
+    </ECEntityClass>
+    <ECEntityClass typeName="OHDOT_StormSanNode__x007C__DefaultPropsSetup">
+        <BaseClass>bis:GraphicalElement3d</BaseClass>
+        <ECProperty propertyName="Type__x007C__DefaultSetup" typeName="boolean" displayLabel="Type|DefaultSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__DefaultPropsSetup" priority="2147418111"/>
+        <ECProperty propertyName="TypeLabel__x007C__DefaultSetup" typeName="boolean" displayLabel="TypeLabel|DefaultSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__DefaultPropsSetup" priority="2147418070"/>
+        <ECProperty propertyName="Existing_Action_Label__x007C__DefaultSetup" typeName="boolean" displayLabel="Existing_Action_Label|DefaultSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__DefaultPropsSetup" priority="2147418069"/>
+        <ECProperty propertyName="isExisting__x007C__DefaultSetup" typeName="boolean" displayLabel="isExisting|DefaultSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__DefaultPropsSetup" priority="2147418067"/>
+        <ECProperty propertyName="Prefix__x007C__DefaultSetup" typeName="boolean" displayLabel="Prefix|DefaultSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__DefaultPropsSetup" priority="2147418066"/>
+    </ECEntityClass>
+    <ECEntityClass typeName="OHDOT_StormSanNode__x007C__Overwrite">
+        <BaseClass>bis:GraphicalElement3d</BaseClass>
+        <ECProperty propertyName="Type__x007C__Overwrite" typeName="boolean" displayLabel="Type|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418111"/>
+        <ECProperty propertyName="Offset__x007C__Overwrite" typeName="boolean" displayLabel="Offset|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418110"/>
+        <ECProperty propertyName="AbsOffset__x007C__Overwrite" typeName="boolean" displayLabel="AbsOffset|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418109"/>
+        <ECProperty propertyName="OffsetSide__x007C__Overwrite" typeName="boolean" displayLabel="OffsetSide|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418108"/>
+        <ECProperty propertyName="Grate_Rim_Elevation__x007C__Overwrite" typeName="boolean" displayLabel="Grate_Rim_Elevation|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418107"/>
+        <ECProperty propertyName="Conduit1Angle__x007C__Overwrite" typeName="boolean" displayLabel="Conduit1Angle|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418104"/>
+        <ECProperty propertyName="Conduit1Direction__x007C__Overwrite" typeName="boolean" displayLabel="Conduit1Direction|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418103"/>
+        <ECProperty propertyName="Conduit2Angle__x007C__Overwrite" typeName="boolean" displayLabel="Conduit2Angle|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418102"/>
+        <ECProperty propertyName="Conduit2Direction__x007C__Overwrite" typeName="boolean" displayLabel="Conduit2Direction|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418101"/>
+        <ECProperty propertyName="Conduit3Angle__x007C__Overwrite" typeName="boolean" displayLabel="Conduit3Angle|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418100"/>
+        <ECProperty propertyName="Conduit3Direction__x007C__Overwrite" typeName="boolean" displayLabel="Conduit3Direction|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418099"/>
+        <ECProperty propertyName="Conduit4Angle__x007C__Overwrite" typeName="boolean" displayLabel="Conduit4Angle|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418098"/>
+        <ECProperty propertyName="Conduit5Angle__x007C__Overwrite" typeName="boolean" displayLabel="Conduit5Angle|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418097"/>
+        <ECProperty propertyName="Conduit4Direction__x007C__Overwrite" typeName="boolean" displayLabel="Conduit4Direction|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418096"/>
+        <ECProperty propertyName="Conduit5Direction__x007C__Overwrite" typeName="boolean" displayLabel="Conduit5Direction|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418095"/>
+        <ECProperty propertyName="OutgoingConduitAngle__x007C__Overwrite" typeName="boolean" displayLabel="OutgoingConduitAngle|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418093"/>
+        <ECProperty propertyName="OutgoingConduitDirection__x007C__Overwrite" typeName="boolean" displayLabel="OutgoingConduitDirection|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418092"/>
+        <ECProperty propertyName="TypeLabel__x007C__Overwrite" typeName="boolean" displayLabel="TypeLabel|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418070"/>
+        <ECProperty propertyName="Existing_Action_Label__x007C__Overwrite" typeName="boolean" displayLabel="Existing_Action_Label|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418069"/>
+        <ECProperty propertyName="Station__x007C__Overwrite" typeName="boolean" displayLabel="Station|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418068"/>
+        <ECProperty propertyName="isExisting__x007C__Overwrite" typeName="boolean" displayLabel="isExisting|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418067"/>
+        <ECProperty propertyName="Prefix__x007C__Overwrite" typeName="boolean" displayLabel="Prefix|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418066"/>
+        <ECProperty propertyName="BaselineName__x007C__Overwrite" typeName="boolean" displayLabel="BaselineName|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418045"/>
+        <ECProperty propertyName="ConnectedPipes__x007C__Overwrite" typeName="boolean" displayLabel="ConnectedPipes|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418044"/>
+        <ECProperty propertyName="ConnectedPipes_withInverts__x007C__Overwrite" typeName="boolean" displayLabel="ConnectedPipes_withInverts|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418043"/>
+        <ECProperty propertyName="Invert_Elevation__x007C__Overwrite" typeName="boolean" displayLabel="Invert_Elevation|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" priority="2147418042"/>
+    </ECEntityClass>
+    <ECEntityClass typeName="OHDOT_StormSanNode__x007C__UDXPropsSetup">
+        <BaseClass>bis:GraphicalElement3d</BaseClass>
+        <ECProperty propertyName="Type__x007C__UDXSetup" typeName="string" displayLabel="Type|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__UDXPropsSetup" priority="2147418111"/>
+        <ECProperty propertyName="Offset__x007C__UDXSetup" typeName="string" displayLabel="Offset|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__UDXPropsSetup" priority="2147418110"/>
+        <ECProperty propertyName="AbsOffset__x007C__UDXSetup" typeName="string" displayLabel="AbsOffset|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__UDXPropsSetup" priority="2147418109"/>
+        <ECProperty propertyName="OffsetSide__x007C__UDXSetup" typeName="string" displayLabel="OffsetSide|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__UDXPropsSetup" priority="2147418108"/>
+        <ECProperty propertyName="Existing_Action_Label__x007C__UDXSetup" typeName="string" displayLabel="Existing_Action_Label|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__UDXPropsSetup" priority="2147418069"/>
+        <ECProperty propertyName="Station__x007C__UDXSetup" typeName="string" displayLabel="Station|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__UDXPropsSetup" priority="2147418068"/>
+        <ECProperty propertyName="BaselineName__x007C__UDXSetup" typeName="string" displayLabel="BaselineName|UDXSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__UDXPropsSetup" priority="2147418045"/>
+    </ECEntityClass>
+    <ECEntityClass typeName="OHDOT_StormSanNodeElementAspect">
+        <BaseClass>bis:ElementMultiAspect</BaseClass>
+        <ECProperty propertyName="AbsOffset" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418104" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="BaselineName" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418108"/>
+        <ECProperty propertyName="Conduit1Angle" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418088"/>
+        <ECProperty propertyName="Conduit1Direction" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418087"/>
+        <ECProperty propertyName="Conduit1Invert" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418089" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="Conduit1isExisting" typeName="boolean" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418094"/>
+        <ECProperty propertyName="Conduit1Label" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418095"/>
+        <ECProperty propertyName="Conduit1Prefix" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418093"/>
+        <ECProperty propertyName="Conduit1Prefix_Size" typeName="string" readOnly="true" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418091"/>
+        <ECProperty propertyName="Conduit1Size" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418092"/>
+        <ECProperty propertyName="Conduit1Type" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418090"/>
+        <ECProperty propertyName="Conduit2Angle" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418079"/>
+        <ECProperty propertyName="Conduit2Direction" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418078"/>
+        <ECProperty propertyName="Conduit2Invert" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418080" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="Conduit2isExisting" typeName="boolean" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418085"/>
+        <ECProperty propertyName="Conduit2Label" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418086"/>
+        <ECProperty propertyName="Conduit2Prefix" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418084"/>
+        <ECProperty propertyName="Conduit2Prefix_Size" typeName="string" readOnly="true" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418082"/>
+        <ECProperty propertyName="Conduit2Size" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418083"/>
+        <ECProperty propertyName="Conduit2Type" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418081"/>
+        <ECProperty propertyName="Conduit3Angle" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418070"/>
+        <ECProperty propertyName="Conduit3Direction" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418069"/>
+        <ECProperty propertyName="Conduit3Invert" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418071" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="Conduit3isExisting" typeName="boolean" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418076"/>
+        <ECProperty propertyName="Conduit3Label" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418077"/>
+        <ECProperty propertyName="Conduit3Prefix" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418075"/>
+        <ECProperty propertyName="Conduit3Prefix_Size" typeName="string" readOnly="true" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418073"/>
+        <ECProperty propertyName="Conduit3Size" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418074"/>
+        <ECProperty propertyName="Conduit3Type" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418072"/>
+        <ECProperty propertyName="Conduit4Angle" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418061"/>
+        <ECProperty propertyName="Conduit4Direction" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418060"/>
+        <ECProperty propertyName="Conduit4Invert" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418062" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="Conduit4isExisting" typeName="boolean" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418067"/>
+        <ECProperty propertyName="Conduit4Label" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418068"/>
+        <ECProperty propertyName="Conduit4Prefix" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418066"/>
+        <ECProperty propertyName="Conduit4Prefix_Size" typeName="string" readOnly="true" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418064"/>
+        <ECProperty propertyName="Conduit4Size" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418065"/>
+        <ECProperty propertyName="Conduit4Type" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418063"/>
+        <ECProperty propertyName="Conduit5Angle" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418052"/>
+        <ECProperty propertyName="Conduit5Direction" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418051"/>
+        <ECProperty propertyName="Conduit5Invert" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418053" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="Conduit5isExisting" typeName="boolean" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418058"/>
+        <ECProperty propertyName="Conduit5Label" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418059"/>
+        <ECProperty propertyName="Conduit5Prefix" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418057"/>
+        <ECProperty propertyName="Conduit5Prefix_Size" typeName="string" readOnly="true" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418055"/>
+        <ECProperty propertyName="Conduit5Size" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418056"/>
+        <ECProperty propertyName="Conduit5Type" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418054"/>
+        <ECProperty propertyName="ConnectedPipes" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418040"/>
+        <ECProperty propertyName="ConnectedPipes_withInverts" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418039"/>
+        <ECProperty propertyName="Existing_Action_Label" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418097"/>
+        <ECProperty propertyName="FeatureName" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418111"/>
+        <ECProperty propertyName="Grate_Rim_Elevation" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418096" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="Invert_Elevation" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418095" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="isExisting" typeName="boolean" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418102"/>
+        <ECProperty propertyName="Offset" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418105" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="OffsetSide" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418103"/>
+        <ECProperty propertyName="OutgoingConduitAngle" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418043"/>
+        <ECProperty propertyName="OutgoingConduitDirection" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418042"/>
+        <ECProperty propertyName="OutgoingConduitInvert" typeName="double" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418044" kindOfQuantity="LENGTH">
+            <ECCustomAttributes>
+                <OldPersistenceUnit xmlns="ECv3ConversionAttributes.01.00.01">
+                    <Name>FOOT</Name>
+                </OldPersistenceUnit>
+            </ECCustomAttributes>
+        </ECProperty>
+        <ECProperty propertyName="OutgoingConduitisExisting" typeName="boolean" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418049"/>
+        <ECProperty propertyName="OutgoingConduitLabel" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418050"/>
+        <ECProperty propertyName="OutgoingConduitPrefix" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418048"/>
+        <ECProperty propertyName="OutgoingConduitPrefix_Size" typeName="string" readOnly="true" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418046"/>
+        <ECProperty propertyName="OutgoingConduitSize" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418047"/>
+        <ECProperty propertyName="OutgoingConduitType" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418045"/>
+        <ECProperty propertyName="Prefix" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418101"/>
+        <ECProperty propertyName="Prefix_Type" typeName="string" readOnly="true" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418099"/>
+        <ECProperty propertyName="Station" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418107"/>
+        <ECProperty propertyName="Type" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418100"/>
+        <ECProperty propertyName="TypeLabel" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" priority="2147418098"/>
+    </ECEntityClass>
+    <ECEntityClass typeName="OHDOT_UtilityConduit">
+        <BaseClass>bis:GraphicalElement3d</BaseClass>
+        <ECProperty propertyName="Type" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" priority="2147418108"/>
+        <ECProperty propertyName="Size" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" priority="2147418106"/>
+        <ECProperty propertyName="Suffix" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" priority="2147418104"/>
+        <ECProperty propertyName="isExisting" typeName="boolean" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" priority="2147418110"/>
+        <ECProperty propertyName="Prefix" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" priority="2147418109"/>
+        <ECProperty propertyName="Prefix_Type" typeName="string" readOnly="true" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" priority="2147418107"/>
+        <ECProperty propertyName="Prefix_Size" typeName="string" readOnly="true" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" priority="2147418105"/>
+    </ECEntityClass>
+    <ECEntityClass typeName="OHDOT_UtilityConduit__x007C__CalcPropsSetup">
+        <BaseClass>bis:GraphicalElement3d</BaseClass>
+        <ECProperty propertyName="Size__x007C__CalcSetup" typeName="string" displayLabel="Size|CalcSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit__x007C__CalcPropsSetup" priority="2147418110"/>
+    </ECEntityClass>
+    <ECEntityClass typeName="OHDOT_UtilityConduit__x007C__DefaultPropsSetup">
+        <BaseClass>bis:GraphicalElement3d</BaseClass>
+        <ECProperty propertyName="Type__x007C__DefaultSetup" typeName="boolean" displayLabel="Type|DefaultSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit__x007C__DefaultPropsSetup" priority="2147418111"/>
+        <ECProperty propertyName="Suffix__x007C__DefaultSetup" typeName="boolean" displayLabel="Suffix|DefaultSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit__x007C__DefaultPropsSetup" priority="2147418109"/>
+        <ECProperty propertyName="isExisting__x007C__DefaultSetup" typeName="boolean" displayLabel="isExisting|DefaultSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit__x007C__DefaultPropsSetup" priority="2147418108"/>
+        <ECProperty propertyName="Prefix__x007C__DefaultSetup" typeName="boolean" displayLabel="Prefix|DefaultSetup" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit__x007C__DefaultPropsSetup" priority="2147418107"/>
+    </ECEntityClass>
+    <ECEntityClass typeName="OHDOT_UtilityConduit__x007C__Overwrite">
+        <BaseClass>bis:GraphicalElement3d</BaseClass>
+        <ECProperty propertyName="Type__x007C__Overwrite" typeName="boolean" displayLabel="Type|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit__x007C__Overwrite" priority="2147418111"/>
+        <ECProperty propertyName="Size__x007C__Overwrite" typeName="boolean" displayLabel="Size|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit__x007C__Overwrite" priority="2147418110"/>
+        <ECProperty propertyName="Suffix__x007C__Overwrite" typeName="boolean" displayLabel="Suffix|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit__x007C__Overwrite" priority="2147418109"/>
+        <ECProperty propertyName="isExisting__x007C__Overwrite" typeName="boolean" displayLabel="isExisting|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit__x007C__Overwrite" priority="2147418108"/>
+        <ECProperty propertyName="Prefix__x007C__Overwrite" typeName="boolean" displayLabel="Prefix|Overwrite" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit__x007C__Overwrite" priority="2147418107"/>
+    </ECEntityClass>
+    <ECEntityClass typeName="OHDOT_UtilityConduitElementAspect" displayLabel="OHDOT_UtilityConduit">
+        <BaseClass>bis:ElementMultiAspect</BaseClass>
+        <ECProperty propertyName="Type" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" priority="2147418108"/>
+        <ECProperty propertyName="Size" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" priority="2147418106"/>
+        <ECProperty propertyName="Suffix" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" priority="2147418104"/>
+        <ECProperty propertyName="isExisting" typeName="boolean" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" priority="2147418110"/>
+        <ECProperty propertyName="Prefix" typeName="string" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" priority="2147418109"/>
+        <ECProperty propertyName="Prefix_Type" typeName="string" readOnly="true" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" priority="2147418107"/>
+        <ECProperty propertyName="Prefix_Size" typeName="string" readOnly="true" category="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" priority="2147418105"/>
+    </ECEntityClass>
+    <KindOfQuantity typeName="LENGTH" persistenceUnit="u:M" relativeError="0.0001" presentationUnits="f:DefaultRealU[u:FT]"/>
+    <KindOfQuantity typeName="SLOPE" persistenceUnit="u:M_PER_M" relativeError="0.0001" presentationUnits="f:DefaultRealU[u:PERCENT_SLOPE]"/>
+    <PropertyCategory typeName="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit" displayLabel="OHDOT_StormSanConduit" priority="100000"/>
+    <PropertyCategory typeName="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__CalcPropsSetup" displayLabel="OHDOT_StormSanConduit|CalcPropsSetup" priority="100000"/>
+    <PropertyCategory typeName="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__DefaultPropsSetup" displayLabel="OHDOT_StormSanConduit|DefaultPropsSetup" priority="100000"/>
+    <PropertyCategory typeName="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__Overwrite" displayLabel="OHDOT_StormSanConduit|Overwrite" priority="100000"/>
+    <PropertyCategory typeName="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanConduit__x007C__UDXPropsSetup" displayLabel="OHDOT_StormSanConduit|UDXPropsSetup" priority="100000"/>
+    <PropertyCategory typeName="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode" displayLabel="OHDOT_StormSanNode" priority="100000"/>
+    <PropertyCategory typeName="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__CalcPropsSetup" displayLabel="OHDOT_StormSanNode|CalcPropsSetup" priority="100000"/>
+    <PropertyCategory typeName="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__DefaultPropsSetup" displayLabel="OHDOT_StormSanNode|DefaultPropsSetup" priority="100000"/>
+    <PropertyCategory typeName="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__Overwrite" displayLabel="OHDOT_StormSanNode|Overwrite" priority="100000"/>
+    <PropertyCategory typeName="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_StormSanNode__x007C__UDXPropsSetup" displayLabel="OHDOT_StormSanNode|UDXPropsSetup" priority="100000"/>
+    <PropertyCategory typeName="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit" displayLabel="OHDOT_UtilityConduit" priority="100000"/>
+    <PropertyCategory typeName="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit__x007C__CalcPropsSetup" displayLabel="OHDOT_UtilityConduit|CalcPropsSetup" priority="100000"/>
+    <PropertyCategory typeName="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit__x007C__DefaultPropsSetup" displayLabel="OHDOT_UtilityConduit|DefaultPropsSetup" priority="100000"/>
+    <PropertyCategory typeName="DgnCustomItemTypes_OHDOT_DU__x003A__OHDOT_UtilityConduit__x007C__Overwrite" displayLabel="OHDOT_UtilityConduit|Overwrite" priority="100000"/>
+</ECSchema>

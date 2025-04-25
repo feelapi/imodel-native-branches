@@ -28,7 +28,62 @@ struct SchemaRemapTestFixture : public ECDbTestFixture
                                                                     if (PREPARESTATUS == ECSqlStatus::Success)\
                                                                         ASSERT_EQ(STEPSTATUS, stmt.Step());\
                                                                    }
+//---------------------------------------------------------------------------------------
+// @bsimethod
+//+---------------+---------------+---------------+---------------+---------------+------
+TEST_F(SchemaRemapTestFixture, RemapStructThatAllocateNewColumnsWhenMovedToOverFlow)
+    {
+      BeFileName documentsRoot;
+      BeFileName outDir;
+      BeTest::GetHost().GetDocumentsRoot(documentsRoot);
+      BeTest::GetHost().GetOutputRoot(outDir);
+      BeFileName remapRootDir(documentsRoot);
+      remapRootDir.AppendToPath(L"ECDb/remap");
 
+      BeFileName origFile(remapRootDir);
+      origFile.AppendToPath(L"remap.ecdb");
+
+      BeFileName testFile(documentsRoot);
+      testFile.AppendToPath(L"remap.ecdb");
+
+      if(testFile.DoesPathExist())
+        BeFileName::BeDeleteFile(testFile);
+
+      BeFileName::BeCopyFile(origFile, testFile);
+
+      BeFileName schemaRootDir(remapRootDir);
+      schemaRootDir.AppendToPath(L"schemas");
+
+      BeFileName schemaFile1(schemaRootDir);
+      schemaFile1.AppendToPath(L"DgnCustomItemTypes_Baker_OHDOT_PayItems.01.00.11.ecschema.xml");
+
+      BeFileName schemaFile2(schemaRootDir);
+      schemaFile2.AppendToPath(L"DgnCustomItemTypes_OHDOT_DU.01.00.04.ecschema.xml");
+
+      BentleyApi::ECN::ECSchemaReadContextPtr  schemaContext = BentleyApi::ECN::ECSchemaReadContext::CreateContext();
+      schemaContext->AddSchemaPath(schemaRootDir);
+      schemaContext->SetSkipValidation(true);
+
+      BentleyApi::bvector<BentleyApi::ECN::ECSchemaCP> schemas;
+      BentleyApi::ECN::ECSchemaPtr ecSchema = nullptr;
+      BentleyApi::ECN::ECSchema::ReadFromXmlFile(ecSchema, schemaFile1.GetName(), *schemaContext);
+      schemas.push_back(ecSchema.get());
+
+      BentleyApi::ECN::ECSchemaPtr ecSchema2 = nullptr;
+      BentleyApi::ECN::ECSchema::ReadFromXmlFile(ecSchema2, schemaFile2.GetName(), *schemaContext);
+      schemas.push_back(ecSchema.get());
+
+      ECDb db;
+      ASSERT_EQ(DbResult::BE_SQLITE_OK, db.OpenBeSQLiteDb(testFile, ECDb::OpenParams(Db::OpenMode::ReadWrite)));
+
+      SchemaManager::SchemaImportOptions options = SchemaManager::SchemaImportOptions::DoNotFailSchemaValidationForLegacyIssues
+          | SchemaManager::SchemaImportOptions::DoNotFailForDeletionsOrModifications
+          | SchemaManager::SchemaImportOptions::AllowDataTransformDuringSchemaUpgrade;
+
+      ASSERT_EQ(db.Schemas().ImportSchemas(schemas, options), SchemaImportResult::OK);
+      db.SaveChanges();
+      db.CloseDb();
+    }
 //---------------------------------------------------------------------------------------
 // @bsimethod
 //+---------------+---------------+---------------+---------------+---------------+------
@@ -4134,7 +4189,7 @@ TEST_F(SchemaRemapTestFixture, IfcProblemJune21)
 BentleyStatus SchemaRemapTestFixture::ImportSchemaFromFile(BeFileName const& fileName)
     {
     ECSchemaReadContextPtr ctx = ECSchemaReadContext::CreateContext(false, true);
-    
+
     ctx->AddSchemaLocater(m_ecdb.GetSchemaLocater());
     BeFileName directory = fileName.GetDirectoryName();
     ctx->AddSchemaPath(directory);
@@ -6821,7 +6876,7 @@ TEST_F(SchemaRemapTestFixture, RevitStoryScenario)
     </ECEntityClass>
 </ECSchema>
         )schema";
-        
+
     Utf8PrintfString schemaV1Xml(schemaBaseline, "01.00.00", "CompositeElement");
     SchemaItem schemaV1(schemaV1Xml);
 

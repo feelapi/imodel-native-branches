@@ -108,7 +108,7 @@ struct ClassMapColumnFactory final
                 ClassMap const& GetClassMap() const { return m_classMap; }
                 ColumnMaps& GetColumnMaps();
             };
-        
+
     private:
         ClassMap const& m_classMap;
         mutable DbTable* m_primaryOrJoinedTable = nullptr;
@@ -147,10 +147,11 @@ struct ClassMapColumnFactory final
             GetColumnMaps()->Insert(map.GetRelECClassIdPropertyMap());
             return true;
             }
-        DbColumn const* FindColumn(Utf8CP accessString) const 
+        DbColumn const* FindColumn(Utf8CP accessString) const
             {
             return GetColumnMaps()->FindP(accessString);
             }
+        void EnsurePropertyGoesToOverflow(Utf8StringCR propertyName, SchemaImportContext& ctx) const;
         void EvaluateIfPropertyGoesToOverflow(Utf8StringCR propertyName, SchemaImportContext& ctx) const;
         void EvaluateIfPropertyGoesToOverflow(uint32_t columnsRequired, SchemaImportContext& ctx) const;
         void ResetCurrentPropertyOverflowFlag() const { m_putCurrentPropertyToOverflow = false; }
